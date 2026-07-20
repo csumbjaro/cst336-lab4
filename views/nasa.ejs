@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<%- include ('partials/head.ejs')%>
+<style>
+    body {
+        background-size: cover;
+    }
+</style>
+<body>
+    <h1>The Solar System</h1>
+     <%- include ('partials/nav.ejs')%>
+
+    <h2><%= nasaData.title %></h2>
+    <h3>Picture of the day</h3>
+    <img src="<%= nasaData.url %>" alt="<%= nasaData.title %>">
+    <p>
+        <%= nasaData.explanation %>
+    </p>
+
+    <%- include ('partials/footer.ejs')%>
+</body>
+</html>

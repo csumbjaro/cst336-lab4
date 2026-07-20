@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<%- include ('partials/head.ejs')%>
+<body>
+    <h1>The Solar System</h1>
+     <%- include ('partials/nav.ejs')%>
+    <h2>Planet <%= planetName %></h2>
+    <p>
+        <%= planetInfo.description %>
+    </p>
+    <p>
+        <strong>Length of a Day:</strong>
+        <%= planetInfo.oneEarthDay %>
+    </p>
+
+    <p>
+        <strong>Radius:</strong>
+        <%= planetInfo.radius %> miles
+    </p>
+
+    <p>
+        <strong>Number of Moons:</strong>
+        <%= planetInfo.moons %>
+    </p>
+    
+
+    <img src="<%= planetInfo.image %>" alt="Planet <%= planetName %>">
+
+    <%- include ('partials/footer.ejs')%>
+</body>
+</html>
